@@ -52,7 +52,7 @@ Response: 200 OK
   }
 ]
 ```
-
+<img width="953" height="488" alt="Image" src="https://github.com/user-attachments/assets/97242b18-addb-4c87-9eb3-44501bf5a176" />
 #### GET /api/books/{id}
 Get book by ID
 ```
