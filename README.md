@@ -88,6 +88,7 @@ Response: 204 No Content or 404 Not Found
 ```
 
 ---
+<img width="944" height="494" alt="Image" src="https://github.com/user-attachments/assets/33cee6f1-610e-43a1-864a-0978b5889f8c" />
 
 ## Question 2: Student Registration API
 
