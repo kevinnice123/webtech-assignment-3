@@ -80,6 +80,7 @@ Request Body:
 Response: 201 Created
 ```
 
+
 #### DELETE /api/books/{id}
 Delete a book
 ```
@@ -134,6 +135,7 @@ Request Body:
 }
 Response: 201 Created
 ```
+
 
 #### PUT /api/students/{studentId}
 Update student information
@@ -245,6 +247,7 @@ Example: GET /api/products/category/Electronics
 Response: 200 OK
 ```
 
+
 #### GET /api/products/brand/{brand}
 Get products by brand
 ```
@@ -278,8 +281,8 @@ Add new product
 ```json
 Request Body:
 {
-  "name": "iPad Pro",
-  "description": "Tablet device",
+  "name": "iPhone 17 pro max",
+  "description": "electronic device",
   "price": 799.99,
   "category": "Electronics",
   "stockQuantity": 25,
@@ -287,6 +290,8 @@ Request Body:
 }
 Response: 201 Created
 ```
+<img width="954" height="494" alt="image" src="https://github.com/user-attachments/assets/9c967ff1-093e-49c3-8655-e827417e6c44" />
+
 
 #### PUT /api/products/{productId}
 Update product details
